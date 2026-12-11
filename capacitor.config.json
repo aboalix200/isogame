@@ -1,0 +1,6 @@
+{
+  "appId": "com.gameiso.app",
+  "appName": "Game ISO",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
